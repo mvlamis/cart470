@@ -11,5 +11,6 @@
 [Week 9](journals/week9.md)
 [Week 10](journals/week10.md)
 [Week 11](journals/week11.md)
+[Week 12](journals/week12.md)
 
 ### [Living Learning Contract](living-learning-contract.md)
